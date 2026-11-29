@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="ru" class="scroll-smooth">
+<html lang="ru-KZ" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <link rel="preload" as="image" href="/images/evakuator-karaganda.webp" fetchpriority="high">
@@ -8,9 +8,12 @@
   
   
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Эвакуатор в Караганде и области 24/7 | AutoKomek</title>
+<title>Эвакуатор в Караганде 24/7 — от 10 000 ₸ | AutoKomek</title>
 <meta name="description" content="Эвакуатор AutoKomek в Караганде и области круглосуточно. Город от 10 000 ₸, межгород от 250 ₸/км. Подача по городу 15–30 минут ориентировочно. До 16 тонн. +7 775 009 29 09.">
 <link rel="canonical" href="https://www.autokomek09.kz/" />
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:locale" content="ru_KZ">
+  <meta property="og:site_name" content="AutoKomek">
   <meta property="og:type" content="website">
   <meta property="og:title" content="AutoKomek — эвакуатор в Караганде и области">
   <meta property="og:description" content="Круглосуточная эвакуация автомобилей. Город и межгород. +7 775 009 29 09.">
@@ -34,10 +37,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap">
 </noscript>
   <link rel="stylesheet" href="/css/tailwind.min.css">
-  <link rel="preload" href="/css/aos.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript>
-<link rel="stylesheet" href="/css/aos.css">
-</noscript>
+
 
   <style>
     .site-icon { display:inline-block; width:1em; height:1em; vertical-align:-0.125em; fill:currentColor; flex-shrink:0; }
@@ -243,6 +243,14 @@
     .ak-platform-copy {flex:1;min-width:0;}
     .ak-platform-copy strong,.ak-platform-copy small {display:block;}
     .ak-platform-copy small {color:#475569;font-size:13px;}
+    .ak-hero-facts {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 12px;text-align:left;}
+    .ak-hero-facts div {background:white;border:1px solid #e2e8f0;border-radius:14px;padding:12px;}
+    .ak-hero-facts dt {font-size:13px;color:#475569;}
+    .ak-hero-facts dd {font-weight:700;color:#991b1b;margin:4px 0 0;}
+    .scorlling {display:flex;gap:12px;overflow-x:auto;mask-image:none;-webkit-mask-image:none;scroll-snap-type:x proximity;}
+    .scorlling .item {position:relative;left:auto;flex:0 0 250px;animation:none;scroll-snap-align:start;}
+    .radar-pulse::before,.radar-pulse::after {animation:none;}
+    @media(max-width:639px){#top h1{font-size:clamp(32px,9vw,48px);} #top .ak-hero-facts dd{font-size:15px;}}
   </style>
 <script type="application/ld+json">
 {
@@ -388,7 +396,25 @@
         "@type": "ContactPoint",
         "telephone": "+77750092909",
         "contactType": "customer service",
-        "url": "https://wa.me/77750092909"
+        "url": "https://wa.me/77750092909",
+        "availableLanguage": [
+          "ru"
+        ]
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Услуги эвакуатора",
+        "itemListElement": [
+          {
+            "@id": "https://www.autokomek09.kz/#city-offer"
+          },
+          {
+            "@id": "https://www.autokomek09.kz/#intercity-offer"
+          }
+        ]
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.autokomek09.kz/#webpage"
       }
     },
     {
@@ -517,6 +543,10 @@
             "minPrice": 10000,
             "priceCurrency": "KZT",
             "unitText": "поездка"
+          },
+          "@id": "https://www.autokomek09.kz/#city-offer",
+          "seller": {
+            "@id": "https://www.autokomek09.kz/#business"
           }
         },
         {
@@ -528,6 +558,10 @@
             "minPrice": 250,
             "priceCurrency": "KZT",
             "unitText": "км"
+          },
+          "@id": "https://www.autokomek09.kz/#intercity-offer",
+          "seller": {
+            "@id": "https://www.autokomek09.kz/#business"
           }
         }
       ]
@@ -536,12 +570,144 @@
       "@type": "WebPage",
       "@id": "https://www.autokomek09.kz/#webpage",
       "url": "https://www.autokomek09.kz/",
-      "name": "Эвакуатор в Караганде и области 24/7 | AutoKomek",
+      "name": "Эвакуатор в Караганде 24/7 — от 10 000 ₸ | AutoKomek",
       "inLanguage": "ru-KZ",
       "mainEntity": {
         "@id": "https://www.autokomek09.kz/#service"
       },
       "about": {
+        "@id": "https://www.autokomek09.kz/#business"
+      },
+      "isPartOf": {
+        "@id": "https://www.autokomek09.kz/#website"
+      },
+      "publisher": {
+        "@id": "https://www.autokomek09.kz/#business"
+      },
+      "hasPart": {
+        "@id": "https://www.autokomek09.kz/#faq"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.autokomek09.kz/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Как вызвать эвакуатор в Караганде?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для вызова эвакуатора AutoKomek позвоните по номеру +7 775 009 29 09 или отправьте своё местоположение через WhatsApp. Работаем круглосуточно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько стоит эвакуатор в Караганде?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Стоимость эвакуатора по городу — от 10 000 тенге, межгород — от 250 тенге за километр. Цена зависит от типа автомобиля и сложности погрузки. Итоговую стоимость согласовываем до выезда по телефону или через WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Работает ли эвакуатор ночью?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. AutoKomek оказывает услуги эвакуатора 24 часа в сутки, 7 дней в неделю, включая выходные и праздничные дни."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какие автомобили перевозит эвакуатор AutoKomek?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Перевозим легковые автомобили, внедорожники, спецтехнику до 16 тонн."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли вызвать эвакуатор на трассу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Выполняем эвакуацию автомобилей в Караганде, Карагандинской области и по междугородним направлениям."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли заказать эвакуатор после ДТП?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Выполняем сложные погрузки автомобилей после ДТП и поломок с использованием специального оборудования."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какие способы оплаты принимаете?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Принимаем наличную и безналичную оплату услуг эвакуатора."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли ехать вместе с эвакуатором?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В зависимости от используемого эвакуатора предусмотрено до 6 пассажирских мест."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что сообщить при заказе эвакуатора?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Укажите геолокацию, марку автомобиля, состояние колёс и рулевого управления, а также адрес доставки. Это поможет подобрать оборудование и рассчитать стоимость."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "За сколько минут приезжает эвакуатор?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ориентировочное время подачи по Караганде — 15–30 минут. Оно зависит от района, дорожной обстановки и наличия свободной машины."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько стоит эвакуатор по межгороду?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Тариф начинается от 250 тенге за километр. Итоговую стоимость рассчитываем по маршруту и условиям погрузки и согласовываем до выезда."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли погрузить автомобиль с заблокированными колёсами?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Для сложной погрузки используем подкатные тележки, лебёдку и другое необходимое оборудование. Сообщите о блокировке колёс, руля или КПП при заказе."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "В каких районах Караганды работает AutoKomek?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Работаем по Караганде, включая Майкудук, Юго-Восток и Пришахтинск, а также выезжаем в другие населённые пункты и на трассу."
+          }
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://www.autokomek09.kz/#webpage"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.autokomek09.kz/#website",
+      "url": "https://www.autokomek09.kz/",
+      "name": "AutoKomek",
+      "inLanguage": "ru-KZ",
+      "publisher": {
         "@id": "https://www.autokomek09.kz/#business"
       }
     }
@@ -576,11 +742,11 @@
 
 
   <!-- NAV -->
-  <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+  <nav aria-label="Основная навигация" class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
     <div class="relative">
       <div class="container mx-auto px-4 py-3 flex justify-between items-center">
         <a href="#top" class="flex items-center gap-2 select-none">
-          <div class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center text-red-600 animate-pulse">
+          <div class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center text-red-600">
             <svg class="site-icon text-xl" aria-hidden="true" focusable="false" viewBox="0 0 640 512"><use href="#ak-icon-ambulance"></use></svg>
           </div>
           <div>
@@ -655,6 +821,8 @@
             <a href="#regions" class="px-4 py-3 rounded-2xl bg-slate-50 font-bold text-slate-900">География работы</a>
             <a href="#prices" class="px-4 py-3 rounded-2xl bg-slate-50 font-bold text-slate-900">Стоимость</a>
             <a href="#process" class="px-4 py-3 rounded-2xl bg-slate-50 font-bold text-slate-900">Как заказать</a>
+            <a href="#platforms" class="px-4 py-3 rounded-2xl bg-slate-50 font-bold text-slate-900">Отзывы и площадки</a>
+            <a href="#contacts" class="px-4 py-3 rounded-2xl bg-slate-50 font-bold text-slate-900">Контакты</a>
             <a href="#faq" class="px-4 py-3 rounded-2xl bg-slate-50 font-bold text-slate-900">Вопросы и ответы</a>
           </div>
         </div>
@@ -669,26 +837,33 @@
     <div class="absolute bottom-0 left-0 w-[320px] h-[320px] bg-blue-50 rounded-full blur-3xl -z-10 opacity-50 -translate-x-1/2 translate-y-1/2"></div>
 
     <div class="container mx-auto px-4">
-      <div class="flex flex-col-reverse lg:flex-row items-center gap-12">
+      <div class="flex flex-col lg:flex-row items-center gap-12">
 
         <div class="w-full lg:w-1/2 text-center lg:text-left z-10">
           <div class="inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-1.5 rounded-full shadow-sm mb-6">
-            <span class="w-2 h-2 bg-green-500 rounded-full animate-ping"></span>
+            <span class="w-2 h-2 bg-green-500 rounded-full"></span>
             <span class="text-xs font-bold text-slate-600 uppercase tracking-wide">Принимаем заявки круглосуточно</span>
           </div>
 
           <h1 class="text-5xl md:text-7xl font-black mb-6 leading-[1.1] text-slate-900">
             Эвакуатор в <br>
-            <span class="text-gradient">Караганде</span>
+            <span class="text-gradient">Караганде</span> 24/7
           </h1>
 
           <p class="text-lg text-slate-500 mb-8 max-w-lg mx-auto lg:mx-0 font-medium">
             AutoKomek — круглосуточная служба эвакуации автомобилей в Караганде и Карагандинской области. Перевозка легковых автомобилей, внедорожников и спецтехники до 16 тонн. Город и межгород. Работаем 24/7 без выходных.
           </p>
 
-          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+          <dl class="ak-hero-facts" aria-label="Основные условия эвакуации">
+  <div><dt>По городу</dt><dd>от 10 000 ₸</dd></div>
+  <div><dt>Межгород</dt><dd>от 250 ₸/км</dd></div>
+  <div><dt>Подача по городу</dt><dd>15–30 минут*</dd></div>
+  <div><dt>Стоимость</dt><dd>Согласуем до выезда</dd></div>
+</dl>
+<p class="text-sm text-slate-600 mb-4">*Ориентировочно, зависит от района и наличия свободной машины.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
             <a href="tel:+77750092909" class="btn-sos text-white px-8 py-4 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 radar-pulse">
-              <svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 512 512"><use href="#ak-icon-phone-alt"></use></svg> Вызвать срочно
+              <svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 512 512"><use href="#ak-icon-phone-alt"></use></svg> Вызвать эвакуатор
             </a>
             <a href="https://wa.me/77750092909" class="bg-white text-green-600 border-2 border-green-500 px-8 py-4 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 hover:bg-green-50 transition">
               <svg class="site-icon text-2xl" aria-hidden="true" focusable="false" viewBox="0 0 448 512"><use href="#ak-icon-whatsapp"></use></svg> Отправить локацию
@@ -707,7 +882,7 @@
             <div class="absolute inset-0 bg-gradient-to-t from-slate-900/20 to-transparent"></div>
           </div>
 
-          <div class="absolute top-10 left-2 sm:-left-5 bg-white p-4 rounded-2xl shadow-xl z-20 animate-bounce" style="animation-duration: 3s;">
+          <div class="absolute top-10 left-2 sm:-left-5 bg-white p-4 rounded-2xl shadow-xl z-20" style="animation-duration: 3s;">
             <div class="flex items-center gap-3">
               <div class="bg-green-100 p-2 rounded-lg text-green-600"><svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 448 512"><use href="#ak-icon-tag"></use></svg></div>
               <div>
@@ -717,7 +892,7 @@
             </div>
           </div>
 
-          <div class="absolute bottom-10 right-2 sm:-right-5 bg-white p-4 rounded-2xl shadow-xl z-20 animate-bounce" style="animation-duration: 4s;">
+          <div class="absolute bottom-10 right-2 sm:-right-5 bg-white p-4 rounded-2xl shadow-xl z-20" style="animation-duration: 4s;">
             <div class="flex items-center gap-3">
               <div class="text-yellow-400 text-xl"><svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 576 512"><use href="#ak-icon-star"></use></svg></div>
               <div>
@@ -734,7 +909,7 @@
 
 <section id="prices" class="py-16 bg-white">
   <div class="container mx-auto px-4 max-w-4xl">
-    <h2 class="text-3xl font-black text-center mb-6">AutoKomek — услуги эвакуатора в Караганде</h2>
+    <h2 class="text-3xl font-black text-center mb-6">Цены на эвакуатор в Караганде и межгород</h2>
     <p class="text-center text-slate-600 mb-6">Круглосуточная помощь в городе, области и на трассе. Телефон: <a href="tel:+77750092909" class="font-bold">+7 775 009 29 09</a>.</p>
     <div class="ak-region-grid">
       <article class="bg-slate-50 rounded-3xl p-6"><h3 class="font-bold text-lg">По Караганде</h3><p class="text-3xl font-black text-red-600 mt-2">от 10 000 ₸</p></article>
@@ -749,8 +924,7 @@
     <p class="mt-2 text-slate-600">Согласовываем итоговую стоимость до выезда. Цена зависит от маршрута, веса и состояния автомобиля, сложности погрузки. Принимаем наличную и безналичную оплату.</p>
     <h3 class="font-bold text-lg mt-6">Сложная погрузка и оборудование</h3>
     <p class="mt-2 text-slate-600">Перевозим легковые автомобили, внедорожники и спецтехнику. Помогаем после ДТП и при блокировке колёс, руля или КПП. Используем лебёдку, стяжные ремни, подкатные тележки и полиспаст.</p>
-    <h3 class="font-bold text-lg mt-6">Что сообщить при вызове</h3>
-    <ol class="ak-order-list"><li>Марку, вес и состояние автомобиля, наличие повреждений и заблокированных колёс.</li><li>Место погрузки и адрес доставки или геолокацию в WhatsApp.</li><li>Количество пассажиров и особенности погрузки, чтобы согласовать стоимость до выезда.</li></ol>
+
     <div class="mt-6 flex flex-col sm:flex-row gap-3"><a href="tel:+77750092909" class="btn-sos text-white px-6 py-3 rounded-2xl font-bold text-center">Позвонить: +7 775 009 29 09</a><a href="https://wa.me/77750092909" class="bg-green-500 text-white px-6 py-3 rounded-2xl font-bold text-center">Узнать стоимость в WhatsApp</a></div>
   </div>
 </section>
@@ -763,7 +937,7 @@
       </h2>
 
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
-        <a href="tel:+77750092909" class="group bg-slate-50 p-6 rounded-3xl hover:bg-red-500 hover:text-white transition-all duration-300 cursor-pointer" data-aos="fade-up">
+        <a href="tel:+77750092909" class="group bg-slate-50 p-6 rounded-3xl hover:bg-red-500 hover:text-white transition-all duration-300 cursor-pointer">
           <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-2xl text-red-500 mb-4 shadow-sm group-hover:scale-110 transition">
             <svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 640 512"><use href="#ak-icon-car-crash"></use></svg>
           </div>
@@ -771,7 +945,7 @@
           <p class="text-sm text-slate-400 group-hover:text-red-100">Аккуратная погрузка битых авто</p>
         </a>
 
-        <a href="https://wa.me/77750092909" class="group bg-slate-50 p-6 rounded-3xl hover:bg-red-500 hover:text-white transition-all duration-300 cursor-pointer" data-aos="fade-up" data-aos-delay="100">
+        <a href="https://wa.me/77750092909" class="group bg-slate-50 p-6 rounded-3xl hover:bg-red-500 hover:text-white transition-all duration-300 cursor-pointer">
           <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-2xl text-red-500 mb-4 shadow-sm group-hover:scale-110 transition">
             <svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 448 512"><use href="#ak-icon-lock"></use></svg>
           </div>
@@ -779,7 +953,7 @@
           <p class="text-sm text-slate-400 group-hover:text-red-100">Колеса, руль или коробка передач</p>
         </a>
 
-        <a href="tel:+77750092909" class="group bg-slate-50 p-6 rounded-3xl hover:bg-red-500 hover:text-white transition-all duration-300 cursor-pointer" data-aos="fade-up" data-aos-delay="200">
+        <a href="tel:+77750092909" class="group bg-slate-50 p-6 rounded-3xl hover:bg-red-500 hover:text-white transition-all duration-300 cursor-pointer">
           <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-2xl text-red-500 mb-4 shadow-sm group-hover:scale-110 transition">
             <svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 448 512"><use href="#ak-icon-snowflake"></use></svg>
           </div>
@@ -787,7 +961,7 @@
           <p class="text-sm text-slate-400 group-hover:text-red-100">Помощь с извлечением автомобиля лебёдкой</p>
         </a>
 
-        <a href="https://wa.me/77750092909" class="group bg-slate-50 p-6 rounded-3xl hover:bg-red-500 hover:text-white transition-all duration-300 cursor-pointer" data-aos="fade-up" data-aos-delay="300">
+        <a href="https://wa.me/77750092909" class="group bg-slate-50 p-6 rounded-3xl hover:bg-red-500 hover:text-white transition-all duration-300 cursor-pointer">
           <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-2xl text-red-500 mb-4 shadow-sm group-hover:scale-110 transition">
             <svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 640 512"><use href="#ak-icon-truck-pickup"></use></svg>
           </div>
@@ -797,12 +971,12 @@
       </div>
 
       <!-- SCROLLING PHOTOS: 3 local images -->
-      <div class="mt-14" data-aos="fade-up">
+      <div class="mt-14">
         <div class="text-center mb-6">
           <h3 class="text-2xl font-black text-slate-900">Фото <span class="text-red-500">работ</span></h3>
         </div>
 
-        <div class="mx-auto scorlling rounded-[28px] bg-white border border-slate-100">
+        <div class="mx-auto scorlling rounded-[28px] bg-white border border-slate-100" tabindex="0" role="region" aria-label="Фото работ, прокрутите горизонтально">
           <div class="item item1"><img src="/images/evakuator-karaganda.webp" alt="Эвакуатор AutoKomek в Караганде" loading="lazy" decoding="async"></div>
 <div class="item item2"><img src="/images/evakuator-land-cruiser.webp" alt="Эвакуация Toyota Land Cruiser в Караганде" loading="lazy" decoding="async"></div>
 <div class="item item3"><img src="/images/perevozka-vnedorozhnika.webp" alt="Перевозка внедорожников эвакуатором AutoKomek" loading="lazy" decoding="async"></div>
@@ -843,7 +1017,7 @@
           <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-red-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
             <svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 512 512"><use href="#ak-icon-phone"></use></svg>
           </div>
-          <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-slate-50 p-6 rounded-3xl border border-slate-100 shadow-sm" data-aos="fade-right">
+          <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-slate-50 p-6 rounded-3xl border border-slate-100 shadow-sm">
             <h3 class="font-bold text-lg mb-1">1. Звонок / WhatsApp</h3>
             <p class="text-sm text-slate-500">Уточняем место, тип авто и задачу.</p>
           </div>
@@ -853,7 +1027,7 @@
           <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-red-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
             <svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 384 512"><use href="#ak-icon-map-marker-alt"></use></svg>
           </div>
-          <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-slate-50 p-6 rounded-3xl border border-slate-100 shadow-sm" data-aos="fade-left">
+          <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-slate-50 p-6 rounded-3xl border border-slate-100 shadow-sm">
             <h3 class="font-bold text-lg mb-1">2. Выезд</h3>
             <p class="text-sm text-slate-500">Согласовываем цену до выезда. Ориентировочная подача по Караганде — 15–30 минут.</p>
           </div>
@@ -863,7 +1037,7 @@
           <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-red-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
             <svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 448 512"><use href="#ak-icon-check"></use></svg>
           </div>
-          <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-slate-50 p-6 rounded-3xl border border-slate-100 shadow-sm" data-aos="fade-right">
+          <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-slate-50 p-6 rounded-3xl border border-slate-100 shadow-sm">
             <h3 class="font-bold text-lg mb-1">3. Помощь</h3>
             <p class="text-sm text-slate-500">Погрузка, фиксация и доставка по адресу.</p>
           </div>
@@ -991,12 +1165,12 @@
   </section>
   </main>
   <!-- FOOTER -->
-  <footer class="bg-slate-900 text-white py-12 text-center rounded-t-[50px]">
+  <footer id="contacts" class="bg-slate-900 text-white py-12 text-center rounded-t-[50px]">
     <div class="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center text-2xl text-white mx-auto mb-6">
       <svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 512 512"><use href="#ak-icon-shield-alt"></use></svg>
     </div>
     <h2 class="font-bold text-2xl mb-2">AutoKomek</h2>
-    <p class="text-slate-400 text-sm mb-6">Эвакуатор 24/7.</p>
+    <p class="text-slate-400 text-sm mb-6">Эвакуатор в Караганде и области, Казахстан. Работаем круглосуточно.</p>
 
     <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
       <a href="tel:+77750092909" class="bg-white text-slate-900 px-6 py-3 rounded-2xl font-black inline-flex items-center gap-2 hover:bg-slate-100 transition">
@@ -1031,10 +1205,7 @@
       </a>
     </div>
   </div>
-
-  <script defer src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script>
-    document.addEventListener('DOMContentLoaded', () => { if (window.AOS) AOS.init({ once: true, duration: 800 }); else document.querySelectorAll('[data-aos]').forEach(el => el.removeAttribute('data-aos')); });
 
     // burger
     const burgerBtn = document.getElementById('burgerBtn');
@@ -1085,7 +1256,7 @@ document.addEventListener('click', function(event) {
 
   const href = link.getAttribute('href') || '';
 
-  if (href.startsWith('tel:')) {
+  if (href === 'tel:+77750092909') {
     gtag('event', 'phone_click');
   } else if (/^https:\/\/wa\.me\/77750092909(?:[/?#]|$)/.test(href)) {
     gtag('event', 'whatsapp_click');
