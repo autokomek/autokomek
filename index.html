@@ -243,14 +243,10 @@
     .ak-platform-copy {flex:1;min-width:0;}
     .ak-platform-copy strong,.ak-platform-copy small {display:block;}
     .ak-platform-copy small {color:#475569;font-size:13px;}
-    .ak-hero-facts {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 12px;text-align:left;}
-    .ak-hero-facts div {background:white;border:1px solid #e2e8f0;border-radius:14px;padding:12px;}
-    .ak-hero-facts dt {font-size:13px;color:#475569;}
-    .ak-hero-facts dd {font-weight:700;color:#991b1b;margin:4px 0 0;}
     .scorlling {display:flex;gap:12px;overflow-x:auto;mask-image:none;-webkit-mask-image:none;scroll-snap-type:x proximity;}
     .scorlling .item {position:relative;left:auto;flex:0 0 250px;animation:none;scroll-snap-align:start;}
     .radar-pulse::before,.radar-pulse::after {animation:none;}
-    @media(max-width:639px){#top h1{font-size:clamp(32px,9vw,48px);} #top .ak-hero-facts dd{font-size:15px;}}
+    @media(max-width:639px){#top h1{font-size:clamp(32px,9vw,48px);}}
   </style>
 <script type="application/ld+json">
 {
@@ -854,14 +850,7 @@
             AutoKomek — круглосуточная служба эвакуации автомобилей в Караганде и Карагандинской области. Перевозка легковых автомобилей, внедорожников и спецтехники до 16 тонн. Город и межгород. Работаем 24/7 без выходных.
           </p>
 
-          <dl class="ak-hero-facts" aria-label="Основные условия эвакуации">
-  <div><dt>По городу</dt><dd>от 10 000 ₸</dd></div>
-  <div><dt>Межгород</dt><dd>от 250 ₸/км</dd></div>
-  <div><dt>Подача по городу</dt><dd>15–30 минут*</dd></div>
-  <div><dt>Стоимость</dt><dd>Согласуем до выезда</dd></div>
-</dl>
-<p class="text-sm text-slate-600 mb-4">*Ориентировочно, зависит от района и наличия свободной машины.</p>
-<div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
             <a href="tel:+77750092909" class="btn-sos text-white px-8 py-4 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 radar-pulse">
               <svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 512 512"><use href="#ak-icon-phone-alt"></use></svg> Вызвать эвакуатор
             </a>
@@ -880,16 +869,6 @@
      class="w-full h-full object-cover"
      alt="Эвакуатор AutoKomek в Караганде 24/7 — перевозка автомобилей и внедорожников">
             <div class="absolute inset-0 bg-gradient-to-t from-slate-900/20 to-transparent"></div>
-          </div>
-
-          <div class="absolute top-10 left-2 sm:-left-5 bg-white p-4 rounded-2xl shadow-xl z-20" style="animation-duration: 3s;">
-            <div class="flex items-center gap-3">
-              <div class="bg-green-100 p-2 rounded-lg text-green-600"><svg class="site-icon " aria-hidden="true" focusable="false" viewBox="0 0 448 512"><use href="#ak-icon-tag"></use></svg></div>
-              <div>
-                <p class="text-[10px] text-gray-400 font-bold uppercase">Цена от</p>
-                <p class="font-bold text-slate-900">10 000 ₸</p>
-              </div>
-            </div>
           </div>
 
           <div class="absolute bottom-10 right-2 sm:-right-5 bg-white p-4 rounded-2xl shadow-xl z-20" style="animation-duration: 4s;">
